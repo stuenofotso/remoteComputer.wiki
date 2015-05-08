@@ -9,10 +9,7 @@ Intérêt:
 - envoyer un mail à partir de son téléphone non connecté à internet en utilisant son ordinateur connecté à internet.
 - Pleins d'autres possibilités.
 
-Un objectif à long terme est de permettre à un téléphone android de déléguer l'exécution des tâches requérant beaucoup de ressources à l'ordinateur et de recevoir les résultats. Ce qui permettra d'exécuter des programmes qui  jusqu'à présent sont réservés à l'ordinateur directement sur son téléphone sans passer par Internet à l'exemple de l'utilisation de la suite office, de la compilation d'un programme écrit directement sur son téléphone et de voir l'exécution en temps réel, ...
-
-Tout autre idée est la bien venue et les contributeurs sont attendus: ceci est un projet gratuit et open source: Que chacun l'améliore à sa façon.
-
+Tout autre idée est la bien venue ...
 
 
 
